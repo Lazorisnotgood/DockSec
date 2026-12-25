@@ -4,6 +4,18 @@ All notable changes to DockSec are documented in this file.
 
 ## Unreleased
 
+### Added
+
+- **MENTORS.md lists the Google Summer of Code 2027 mentor.** It adds a 2027
+  section that links the project ideas issue, and keeps the 2026 section. (#264)
+
+### Fixed
+
+- **`docksec --compose` now honours `--offline` for every service.** Per-service
+  scans ignored `--offline`, so Trivy updated its database and images missing
+  locally were pulled. Services whose image is not available locally are now
+  recorded as failed instead of being pulled. (#263)
+
 ## 2026.12.25
 
 ### Added
